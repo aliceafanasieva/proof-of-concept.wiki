@@ -1,7 +1,8 @@
 ## Voorbereiding 
-Ter voorbereiding op de sprintreview met de opdrachtgever heb ik mijn readme klaargezet, nog even mijn code zo netjes mogelijk gemaakt met comments erbij en de pagina op live gezet. 
+Ter voorbereiding op de sprintreview met de opdrachtgever heb ik mijn readme klaargezet, nog even mijn code zo netjes mogelijk gemaakt met comments erbij en de pagina op live gezet. Als eerste wil ik laten zien, dat de gebruiker door het in te voeren van zijn gebruikersnaam kan inloggen op de planning pagina en meteen kan zien: Zijn naam, eigen aankomende diensten en volledige planning met ingeroosterde collega's en hun functies per week.   Daarna wil ik laten zien hoe ik de ontwerp heb gemaakt, vertellen over designkeuzes (bijvoorbeeld kleuren van huisstijl) en waarom ik van de huisstijl wilde afwijken. Daarna wil ik mijn code uitleggen, hoe ik de data vanuit de API heb gehaald en doorgegeven bij rendering van pagina's.    
 
-## Eigen evaluatie
+## Verloop
+De sprintreview vond plaats op 20 juni, in het hoofdkantoor van de ANWB, om 13:00.   
 Tijdens de sprintreview was ik de eerste die aan de buurt kwam en heb ik ongeveer een kwartier lange presentatie gehouden, waarbij ik liet zien:
 
 1. **Het product:** werkende website prototype.

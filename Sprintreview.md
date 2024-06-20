@@ -16,7 +16,17 @@ De presentatie was redelijk goed gegaan, ik heb alles - wat ik van plan was om t
 
 ## Feedback van opdrachtgever
 De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
+<details><summary>Beoordelingsformulier 1</details>
 
+</summary>
+
+<details><summary>Beoordelingsformulier 2</details>
+
+</summary>
+
+<details><summary>Beoordelingsformulier 3</details>
+
+</summary>
 
 
 ### Opsomming van feedback  

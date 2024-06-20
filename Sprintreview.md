@@ -12,9 +12,10 @@ Tijdens de sprintreview was ik de eerste die aan de buurt kwam en heb ik ongevee
 Ik liet ook live zien hoe de user de website gaat gebruiken (hoe de user journey verloopt).   
 Daarna heb ik bepaalde vragen over mijn code beantwoord en mijn ontwerpkeuzes toegelicht, omdat mijn ontwerpkeuzes wel beetje verschillen van de rest.   
 ### Conclusie
-De presentatie was redelijk goed gegaan, ik heb alles, wat ik van plan was om te vertellen en te benoemen, verteld, onder andere mijn ontwerpen en technieken van mijn code uitgelegd en toegelicht. Ik heb verder ook alle vragen die er waren beantwoord.
+De presentatie was redelijk goed gegaan, ik heb alles - wat ik van plan was om te vertellen en te benoemen - verteld, onder andere mijn ontwerpen en technieken van mijn code uitgelegd en toegelicht. Ik heb verder ook alle vragen die er waren beantwoord.
 
 ## Feedback van opdrachtgever
+De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaaren: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
 
-## Feedback op groepsgenoten
+
 

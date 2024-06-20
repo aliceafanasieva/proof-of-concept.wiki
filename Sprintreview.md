@@ -15,15 +15,23 @@ Daarna heb ik bepaalde vragen over mijn code beantwoord en mijn ontwerpkeuzes to
 De presentatie was redelijk goed gegaan, ik heb alles - wat ik van plan was om te vertellen en te benoemen - verteld, onder andere mijn ontwerpen en technieken van mijn code uitgelegd en toegelicht. Ik heb verder ook alle vragen die er waren beantwoord.
 
 ## Feedback van opdrachtgever
-De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaaren: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
+De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
 
 
 
 ### Opsomming van feedback  
+Goed beoordeeld: Gebruiksgemak (de tool is gebruiksvriendelijk en intuïtief), gebruik van de technologieën (de juiste technologieën en best practices toegepast), code kwaliteit (de code goed georganiseerd en gedocumenteerd), uitleg en demonstratie (de tool werd duidelijk en effectief gepresenteerd), visueel ontwerp (de tool is visueel aantrekkelijk en consistent), gebruiksvriendelijkheid (de navigatie is logisch en eenvoudig)
 
-**Tops:**  
+**Pluspunten:**  
+* Puur frontend
+* Goed en mooi ontwerp
+* Toggles zijn leuk
 
-
+**Minpunten:**  
+* Nog te basic
+* Niet veel functionaliteiten
+* Nog niet helemaal af  
 
 **Tips:**  
-
+* Authentificatie functie gebruiken
+* Meer gebruikmaken van ANWB styling 

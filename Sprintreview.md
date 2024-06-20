@@ -15,8 +15,8 @@ Daarna heb ik bepaalde vragen over mijn code beantwoord en mijn ontwerpkeuzes to
 De presentatie was redelijk goed gegaan, ik heb alles - wat ik van plan was om te vertellen en te benoemen - verteld, onder andere mijn ontwerpen en technieken van mijn code uitgelegd en toegelicht. Ik heb verder ook alle vragen die er waren beantwoord.
 
 ## Feedback van opdrachtgever
-De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
-<details><summary>Beoordelingsformulier 1</summary>
+De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fons Hettema, Bas Timmerman en Rowan Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
+<details><summary>Beoordelingsformulier Rowan Amatkario</summary>
 
 ![IMG_5844 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/a355a5fc-6e60-4c36-982d-ea14ea8baad2) 
  
@@ -26,7 +26,7 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous
  
 </details>  
 
-<details><summary>Beoordelingsformulier 2</summary>
+<details><summary>Beoordelingsformulier Bas Timmerman</summary>
 
 ![IMG_5847 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/46d39036-0dda-4650-aded-1f7b8f3dcd32) 
  
@@ -36,7 +36,7 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous
   
 </details>  
  
-<details><summary>Beoordelingsformulier 3</summary>  
+<details><summary>Beoordelingsformulier Fons Hettema</summary>  
 
 ![IMG_5850 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/42a7d55a-be41-4868-9a69-44ca0bb9c015)  
 

@@ -20,17 +20,19 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous
 
 
 ### Opsomming van feedback  
-Goed beoordeeld: Gebruiksgemak (de tool is gebruiksvriendelijk en intuïtief), gebruik van de technologieën (de juiste technologieën en best practices toegepast), code kwaliteit (de code goed georganiseerd en gedocumenteerd), uitleg en demonstratie (de tool werd duidelijk en effectief gepresenteerd), visueel ontwerp (de tool is visueel aantrekkelijk en consistent), gebruiksvriendelijkheid (de navigatie is logisch en eenvoudig)
+Goed beoordeeld: Gebruiksgemak (de tool is gebruiksvriendelijk en intuïtief), gebruik van de technologieën (de juiste technologieën en best practices toegepast), code kwaliteit (de code goed georganiseerd en gedocumenteerd), uitleg en demonstratie (de tool werd duidelijk en effectief gepresenteerd), visueel ontwerp (de tool is visueel aantrekkelijk en consistent), gebruiksvriendelijkheid (de navigatie is logisch en eenvoudig). 
 
 **Pluspunten:**  
 * Puur frontend
 * Goed en mooi ontwerp
 * Toggles zijn leuk
+* Mooie presentatie
+* Binnen korte tijd veel gedaan
+* Het idee is leuk
 
 **Minpunten:**  
 * Nog te basic
-* Niet veel functionaliteiten
-* Nog niet helemaal af  
+* Er missen nog wat functionaliteiten
 
 **Tips:**  
 * Authentificatie functie gebruiken

@@ -24,7 +24,7 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous
  
 ![IMG_5846 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/d22c0586-6cee-4001-a1c6-b5ee5a9e10ae) 
  
-</details>
+</details>  
 
 <details><summary>Beoordelingsformulier 2</summary>
 
@@ -34,13 +34,15 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous
  
 ![IMG_5849 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/027167f8-5130-41ba-a5a4-711722882872)
   
-</details>
+</details>  
+ 
+<details><summary>Beoordelingsformulier 3</summary>  
 
+![IMG_5850 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/42a7d55a-be41-4868-9a69-44ca0bb9c015)  
 
+![IMG_5851 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/2a0b2650-7dad-4af9-9c8b-bbf0119c1133)  
 
-<details><summary>Beoordelingsformulier 3</summary>
-
-
+![IMG_5852 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/c199490b-5a71-4cf5-9794-6b0f042ea23c)  
 
 </details>
 

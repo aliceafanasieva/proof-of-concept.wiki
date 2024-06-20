@@ -16,17 +16,35 @@ De presentatie was redelijk goed gegaan, ik heb alles - wat ik van plan was om t
 
 ## Feedback van opdrachtgever
 De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaars: Fous, Bas en Amatkario. Ze hebben elk een beoordelingsformulier ingevuld: 
-<details><summary>Beoordelingsformulier 1</details>
+<details><summary>Beoordelingsformulier 1</summary>
 
-</summary>
+![IMG_5844 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/a355a5fc-6e60-4c36-982d-ea14ea8baad2) 
+ 
+![IMG_5845 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/9dc0d519-5493-4eaa-8d99-02593fcabddf) 
+ 
+![IMG_5846 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/d22c0586-6cee-4001-a1c6-b5ee5a9e10ae) 
+ 
+</details>
 
-<details><summary>Beoordelingsformulier 2</details>
+<details><summary>Beoordelingsformulier 2</summary>
 
-</summary>
+![IMG_5847 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/46d39036-0dda-4650-aded-1f7b8f3dcd32) 
+ 
+![IMG_5848 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/5c7bfd91-088e-4678-a461-7e7b122843bd) 
+ 
+![IMG_5849 Large](https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/027167f8-5130-41ba-a5a4-711722882872)
+  
+</details>
 
-<details><summary>Beoordelingsformulier 3</details>
 
-</summary>
+
+<details><summary>Beoordelingsformulier 3</summary>
+
+
+
+</details>
+
+
 
 
 ### Opsomming van feedback  

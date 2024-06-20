@@ -19,3 +19,11 @@ De beoordeling van opgeleverde opdracht was gegeven door drie beoordelaaren: Fou
 
 
 
+### Opsomming van feedback  
+
+**Tops:**  
+
+
+
+**Tips:**  
+

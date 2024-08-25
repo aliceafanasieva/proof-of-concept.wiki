@@ -32,6 +32,14 @@ Ik heb met mijn groepsgenoten, die ook bij dezelfde opdrachtgever zitten, afgesp
 
 _Een screenshot van afspraak in Teams chat_
 
+### 6 juni: UX Sitemap maken
+
+Door middel van een sitemap kan structuur worden ingebracht aan het process van designen en bouwen van de opdracht. Bij het maken van Sitemap heb ik samengewerkt met Daan, hierbij hebben wij de sterke punten van elkaar gebruikt - mijn sterke punt was ontwerpen van hoe de pagina's met elkaar moeten worden verbonden en welke informatie op de pagina's moet staan, en Daan wist meer over hoe de data moet worden doorgegeven uit API en heeft dit er ook ingezet. 
+
+Hier heb ik in samenwerking met Daan een sitemap gemaakt in Figma:  
+<img width="809" alt="image" src="https://github.com/aliceafanasieva/proof-of-concept/assets/66431299/27891573-a153-4acb-9e47-b79b9ea1318f">  
+
+
 ### Schetsen laten zien aan de groepsgenoten
 
 Op 7 juni waren we allemaal bij elkaar gekomen om elkaars schetsen te bekijken en voor elkaar een feedback te schrijven in Portflow. Patrick uit onze groepje kon er niet zijn op die dag, maar we hebben het opgelost door af te spreken dat hij ons een linkje gaat sturen naar zijn schets in Figma, zodat we alsnog een feedback kunnen schrijven voor hem.   
